@@ -1,0 +1,40 @@
+{
+  "name": "agentsys",
+  "version": "5.8.3",
+  "description": "19 specialized plugins for AI workflow automation - task orchestration, PR workflow, slop detection, code review, drift detection, enhancement analysis, documentation sync, unified static analysis, perf investigations, topic research, agent config linting, cross-tool AI consultation, structured AI debate, workflow pattern learning, codebase onboarding, and contributor guidance",
+  "main": "index.js",
+  "bin": {
+    "agentsys": "./bin/agentsys.js"
+  },
+  "scripts": {
+    "install-plugins": "node install.js",
+    "list": "node index.js list"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "agents",
+    "agentic",
+    "claude-code",
+    "opencode",
+    "codex",
+    "mcp",
+    "automation",
+    "workflow",
+    "code-review",
+    "multi-agent"
+  ],
+  "author": {
+    "name": "Avi Fenesh",
+    "url": "https://github.com/avifenesh"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agent-sh/agentsys.git"
+  },
+  "homepage": "https://github.com/agent-sh/agentsys",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
